@@ -1,0 +1,24 @@
+#main{
+    height: 200px;
+    width: 300px;
+    border: 1px solid;
+    margin: auto;
+    background-color: antiquewhite;
+}
+
+#btn{
+    display: block;
+    margin: auto;
+    background-color: pink;
+    padding: 5px 20px;
+    border-radius: 6px;
+}
+
+#btn:hover{
+    background-color: palevioletred;
+    
+}
+
+#text{
+    background-color: red;
+}

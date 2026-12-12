@@ -1,0 +1,28 @@
+
+#container{
+    margin: auto;
+    height: 400px;
+    width: 300px;
+    border: 1px solid black;
+    padding: 10px 30px;
+    font-size: x-large;
+
+}
+
+#btn{
+    display: block;
+    margin: auto;
+    padding: 4px 30px;
+    border-radius: 8px;
+    background-color: yellow;
+    transition: 0.4s;
+    position: sticky;
+    top: 380px;
+
+}
+
+#btn:hover{
+    background-color: yellowgreen;
+    transform: scaleX(1.06);
+    font-weight: bold;
+}

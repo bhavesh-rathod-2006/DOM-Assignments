@@ -1,0 +1,20 @@
+
+#theme{
+    display: block;
+    margin: auto;
+    padding: 4px 20px;
+    border-radius: 5px;
+    background-color: yellow;
+}
+#theme:hover{
+    background-color: yellowgreen;
+}
+#box{
+    border-radius:10px;
+    margin: auto;
+    height: 350px;
+    width: 300px;
+    /* border: 1px solid red; */
+    padding: 10px 20px;
+    box-shadow: 0px 0px 20px black;
+}
