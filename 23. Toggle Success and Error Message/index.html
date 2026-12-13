@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Toggle Success and Error Message</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 50px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <br><br><br><br>
+    <div id="box">
+        <h1  id="text">Success !</h1>
+    </div>
+    <br>
+    <button id="btn">Button</button>
+
+    <script>
+        let text = document.getElementById("text");
+        let btn = document.getElementById("btn");
+        let condition = true;
+        btn.addEventListener("click",function(){
+            if(condition==true){
+            text.textContent = "Error !";
+            text.style.color = "red";
+            condition = false;
+            }else{
+                text.textContent = "Success !";
+                text.style.color = "green";
+                condition=true;
+            }
+        })
+    </script>
+</body>
+</html>

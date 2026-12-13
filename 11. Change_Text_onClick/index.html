@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Text on Click</title>
+    <style>
+        #box{
+            margin-top: 200px;
+            height: 200px;
+            width: 300px;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            margin: auto;
+            margin-top: 100px;
+        }
+        #btn{
+            padding: 2px 15px;
+            border-radius: 5px;
+            background-color: yellow;
+        }
+        #btn:hover{
+            background-color: rgb(222, 222, 4);
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2  id="text">Click the button.</h2>
+        <button id="btn" >button</button>
+    </div>
+    <script >
+        let btn = document.getElementById("btn");
+        let text = document.getElementById("text");
+        btn.addEventListener("click",function(){
+            text.textContent = "Button was clicked!"
+        })
+    </script>
+</body>
+</html>

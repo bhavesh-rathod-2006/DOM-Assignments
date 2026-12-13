@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Toggle Text and Background</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 120px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 10px;
+            
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <br><br><br><br>
+    <div id="box">
+        <h3 align="center" id="text">Locked ...</h3>
+        <br>
+        <button id="btn">Button</button>
+    </div>
+    <br>
+    
+
+    <script>
+        let body = document.getElementsByTagName("body");
+        let text = document.getElementById("text");
+        let btn = document.getElementById("btn");
+        let condition = true ;
+        btn.addEventListener("click",function(){
+            if(condition == true){
+                text.textContent = "Unlocked ...";
+                body[0].style.backgroundColor = "pink";
+                condition = false;
+            }else{
+                text.textContent = "Locked ...";
+                body[0].style.backgroundColor = "antiquewhite";
+                condition = true;
+            }
+            
+        })
+    </script>
+</body>
+</html>

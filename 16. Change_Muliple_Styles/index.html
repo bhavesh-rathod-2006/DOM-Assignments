@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Multiple Styles</title>
+    <style>
+        .random{
+            color: purple;
+            font-size: 28px;
+            background-color: lightyellow;
+        }
+         #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">Hello EveryOne !</h1>
+    <button id="btn">Button</button>
+    <script>
+      let btn = document.getElementById("btn");
+      let heading = document.getElementsByTagName("h1");
+      btn.addEventListener("click", function(){
+        heading[0].classList.add("random")
+      })
+    </script>
+</body>
+</html>

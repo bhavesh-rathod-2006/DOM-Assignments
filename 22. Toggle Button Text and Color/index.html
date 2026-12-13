@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Button Text and Color</title>
+    <style>
+        #btn{
+            padding: 3px 30px;
+            border-radius: 6px;
+            display: block;
+            margin: auto;
+            margin-top: 200px;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <button id="btn">Show</button>
+    <script>
+        let body = document.getElementsByTagName("body");
+        let btn = document.getElementById("btn");
+        let flag = true;
+        btn.addEventListener("click" , function(){
+            if(flag==true){
+            body[0].style.backgroundColor = "pink";
+            btn.textContent = "Hide";
+            flag = false;
+            }else{
+                body[0].style.backgroundColor = "antiquewhite";
+                btn.textContent = "Show";
+                flag = true;
+            }
+
+        })
+    </script>
+</body>
+</html>

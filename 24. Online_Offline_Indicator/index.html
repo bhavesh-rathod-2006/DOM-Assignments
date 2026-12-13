@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Online / Offline Indicator</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 50px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: antiquewhite;
+            color: green;
+            
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+            
+        }
+    </style>
+</head>
+<body>
+    <br><br><br><br>
+    <div id="box">
+        <h1  id="text">Online !</h1>
+    </div>
+    <br>
+    <button id="btn">Button</button>
+
+    <script>
+        let box = document.getElementById("box");
+        let text = document.getElementById("text");
+        let btn = document.getElementById("btn");
+        let condition = true;
+        btn.addEventListener("click",function(){
+            if(condition==true){
+            text.textContent = "Offline !";
+            text.style.color = "lightgray";
+            box.style.backgroundColor = "black"
+            box.style.border = "1px solid red"
+            condition = false;
+            }else{
+                text.textContent = "Online !";
+                text.style.color = "green";
+                box.style.backgroundColor = "antiquewhite"
+            box.style.border = "1px solid black"
+
+                condition=true;
+            }
+        })
+    </script>
+</body>
+</html>

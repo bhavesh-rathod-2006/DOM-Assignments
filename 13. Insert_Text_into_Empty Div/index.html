@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insert Text into Empty Div</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 50px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 10px;
+            
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <br><br><br><br>
+    <div id="box">
+        <h3 align="center" id="text"></h3>
+    </div>
+    <br>
+    <button id="btn">Button</button>
+
+    <script>
+        let text = document.getElementById("text");
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            text.textContent = "Content loaded successfully !"
+        })
+    </script>
+</body>
+</html>

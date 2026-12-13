@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Change Status Message</title>
+    <style>
+        .box{
+            margin: auto;
+            height: 50px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 10px;
+            
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 25px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <br><br><br><br>
+    <div class="box">
+        <h3 align="center" class="text">Hello Every One..</h3>
+    </div>
+    <br>
+    <div class="box">
+        <h3 align="center" class="text">Welcome to D.O.M ...</h3>
+    </div>
+    <br>
+    <button id="btn">Button</button>
+
+    <script>
+        let text = document.getElementsByClassName("text");
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            text[0].textContent = "Welcome to D.O.M ..."
+        })
+    </script>
+</body>
+</html>
