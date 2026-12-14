@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form Replacement</title>
+    <style>
+        #box, #box2{
+            margin: auto;
+            border: 1px solid black;
+            padding: 10px;
+            width: 240px;
+            margin-top: 100px;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        #btn{
+            display: block;
+            margin: auto;
+            padding: 2px 20px;
+            border-radius: 7px;
+            background-color: yellow;
+            /* transition: 0.3s; */
+        }
+        #btn:hover{
+            background-color: yellowgreen;
+            transform: scaleX(1.1);
+            box-shadow: 0px 0px 10px black;
+
+        }
+        #box2{
+            color: green;
+            display: none;
+        }
+        #box2 > img {
+            display: block;
+            margin: auto;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="box">
+        <form id="form" action="">
+            <h2 align="center">Fill the form </h2>
+            <label for="name">Name :</label>
+            <input type="text" name="" id="name" placeholder="Enter name ...">
+            <br><br>
+            <label for="email">Email :</label>
+            <input type="email" name="" id="email" placeholder="Enter Email ...">
+            <br><br>
+            <label for="age">Age :</label>
+            <input type="number" name="" id="age" min="10" max="100" placeholder="Age ...">
+            <br><br>
+            <input id="btn" type="submit" value="Submit">
+
+        </form>
+    </div>
+    <div id="box2">
+        <h1 align="center">Form Filled successfully!</h1>
+        <img src="https://png.pngtree.com/png-clipart/20240411/ourmid/pngtree-verified-symbol-icon-green-png-image_12277744.png" alt="" height="200px" width="200px">
+
+    </div>
+
+    <script>
+        let form = document.getElementById("form");
+        let box = document.getElementById("box");
+        let box2 = document.getElementById("box2");
+        form.addEventListener("submit" , function(e){
+            e.preventDefault()
+            box.style.display = "none";
+            box2.style.display = "block";
+        })
+
+
+    </script>
+    
+</body>
+</html>

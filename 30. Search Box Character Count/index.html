@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Search Box Character Count</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 100px;
+            width: 242px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+    <form action="">
+        <label for="something">Type here:</label>
+        <input type="text" id="something">
+        <p align="center">Characters : <span id="count">0</span></p>
+    </form>
+    </div>
+
+    <script>
+        let count = document.getElementById("count");
+        let inputBox = document.getElementById("something");
+        let name = "bhavesh";
+        let num = 0;
+        inputBox.addEventListener("input", function(e){
+            let result = e.target.value
+            num = result.length;
+            if(num>40){
+                count.style.color = "red";
+                count.innerHTML = `<b>${num}</b>`
+
+            }else{
+                count.style.color = "black";
+                count.innerHTML = `${num}`
+
+            }
+
+        })
+    </script>
+</body>
+</html>

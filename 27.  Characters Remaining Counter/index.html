@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Characters Remaining Counter</title>
+ <style>
+        #box{
+            margin: auto;
+            height: 100px;
+            width: 242px;
+            margin-top: 100px;
+        }
+        #something{
+            display: block;
+            margin: auto;
+            height: 80px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+    <form action="">
+        <textarea name="" placeholder="Enter something here ..." id="something" maxlength="80"></textarea>
+        <p align="center">Left Characters : <span id="count">80</span></p>
+    </form>
+    </div>
+
+    <script>
+        let count = document.getElementById("count");
+        let inputBox = document.getElementById("something");
+        let name = "bhavesh";
+        let num = 80;
+        inputBox.addEventListener("input", function(e){
+            
+            let result = e.target.value
+            num = 80 - result.length;
+            count.innerHTML = `<b>${num}</b>`
+            if(num<=15){
+                count.style.color = "red";
+            }else{
+                count.style.color = "black";
+            }
+
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Form with Email and Message</title>
+    <style>
+        form{
+            margin: auto;
+            width: 400px;
+            margin-top: 100px;
+        }
+        #box{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Form with Email and Message</legend>
+            <label for="email"></label>
+            <input type="email" name="" id="email" >
+            <br><br>
+            <textarea name="" id="message" placeholder="write a message ..."></textarea>
+            <br><br>
+            <input type="submit" value="Submit">
+            <br>
+        </fieldset>
+        <div id="box"></div>
+    </form>
+    <script>
+        let box = document.getElementById("box");
+        let inputEmail = document.getElementById("email");
+        let inputMessage = document.getElementById("message");
+        let form = document.getElementsByTagName("form");
+        form[0].addEventListener("submit", function(e){
+            e.preventDefault();
+            let mail = inputEmail.value;
+            let message = inputMessage.value;
+            box.innerHTML = `<h2> Submition Confirmed </h2><h4>Email : ${mail}</h4>
+            <h4>Your Message</h4><p>${message}</p> `;
+            
+        })
+    </script>
+</body>
+</html>

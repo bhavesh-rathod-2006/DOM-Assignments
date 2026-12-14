@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Key Random Color</title>
+    <style>
+        #box{
+            margin: auto;
+            height: 120px;
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 8px;
+            background-color: antiquewhite;
+            margin-top: 150px;
+        }
+        #inp{
+            display: block;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2 align="center">Write a paragraph</h2>
+        <form id="form" action="">
+        <input type="text" id="inp">
+        </form>
+    </div>
+
+    <script>
+        let body = document.getElementsByTagName("body")
+        let inputSection = document.getElementById("inp");
+        inputSection.addEventListener("keydown", function(e){
+            let button = e.key
+            
+            
+            if(button == " "){
+                let a = Math.floor(Math.random()*256);
+                let b = Math.floor(Math.random()*256);
+                let c = Math.floor(Math.random()*256);
+              
+                body[0].style.backgroundColor = `rgb(${a},${b},${c})`;
+
+            }
+        })
+    </script>
+</body>
+</html>

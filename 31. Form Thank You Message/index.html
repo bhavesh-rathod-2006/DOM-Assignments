@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Thank You Message</title>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Fill Form</legend>
+            <label for="name">Name:</label>
+            <input type="text" required id="name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" >
+            <br><br>
+            <input type="submit" value="Submit" id="submit">
+
+        </fieldset>
+        <div id="box"></div>
+    </form>
+    <script>
+        let form = document.getElementsByTagName("form");
+        let inputBox = document.getElementsByTagName("input")
+        let box = document.getElementById("box");
+        form[0].addEventListener("submit" , function(e){
+            e.preventDefault();
+            let name = inputBox[0].value
+            box.innerHTML = `Thank you <b> ${name} </b> sir , for submiting the form !`
+        })
+    </script>
+</body>
+</html>
